@@ -1,8 +1,4 @@
-# ClarityEthic
 
-Here is a professional and well-structured `README.md` file for your repository. It includes clear hierarchies, installation steps, and usage instructions.
-
-```markdown
 # ClarityEthic
 
 ClarityEthic is an experimental research framework for **Ethical and Normative Reasoning**. It leverages T5-style sequence-to-sequence models to explore the relationship between **Rationale Generation** (explaining why) and **Norm Generation** (defining rules/labels).
@@ -130,9 +126,4 @@ Training progress is logged to the `logs/` directory. For offline evaluation of 
 * **Model Loading:** Ensure `--from_pretrained` matches a Hugging Face ID or a valid local path containing `config.json` and `pytorch_model.bin`.
 
 ---
-
-```
-
-Would you like me to add a specific **License** or **Citation** section to this file?
-
-```
+# Others Coming Soon!!!
