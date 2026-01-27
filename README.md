@@ -1,15 +1,15 @@
 
 # ClarityEthic
 
-ClarityEthic is an experimental research framework for **Ethical and Normative Reasoning**. It leverages T5-style sequence-to-sequence models to explore the relationship between **Rationale Generation** (explaining why) and **Norm Generation** (defining rules/labels).
+ClarityEthic is a framework for **Ethical and Normative Reasoning**. It leverages T5-style sequence-to-sequence models to explore the relationship between **Rationale Generation** (explaining why) and **Norm Generation** (defining rules/labels).
 
 ---
 
 ## 🚀 Overview
 
 The project is divided into two primary phases:
-1.  **Pretraining**: Multi-task learning focusing on classification and foundational generation.
-2.  **Fine-tuning**: Downstream adaptation for joint rationale and norm reasoning.
+1.  **Pretraining**: Multi-task learning focusing on classification and foundational generation (i.e., classify, generate_r, and generate_n).
+2.  **Fine-tuning**: Downstream adaptation for joint rationale and norm reasoning (i.e., generate_r and generate_n). 
 
 ---
 
